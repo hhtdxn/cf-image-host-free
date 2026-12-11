@@ -1,0 +1,12 @@
+name = "r2-image-host"
+main = "src/index.js"
+compatibility_date = "2026-12-01"
+
+[[r2_buckets]]
+binding = "IMAGES"
+bucket_name = "my-images"       # 改成你的桶名
+
+[vars]
+PUBLIC_BASE = "https://img.example.com"   # 改成你的自定义域名
+MAX_SIZE_MB = "10"
+ALLOW_ORIGIN = "*"

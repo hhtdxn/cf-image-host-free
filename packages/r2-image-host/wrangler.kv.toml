@@ -1,0 +1,14 @@
+# 零绑卡方案：图床跑在 Workers KV 上（1GB 免费）
+# 用法：wrangler deploy -c wrangler.kv.toml
+name = "img-host"
+main = "src/index.js"
+compatibility_date = "2026-12-01"
+
+[[kv_namespaces]]
+binding = "IMAGES"
+id = "<YOUR_KV_NAMESPACE_ID>"
+
+[vars]
+PUBLIC_BASE = "https://img-host.<your-subdomain>.workers.dev"
+MAX_SIZE_MB = "10"
+ALLOW_ORIGIN = "*"
